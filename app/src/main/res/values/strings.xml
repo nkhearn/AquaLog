@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AquaLog</string>
+    <string name="nav_check">Check</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+    <string name="finalize_report">Finalize Report</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="share_pdf">Share PDF</string>
+    <string name="export_settings">Export Settings</string>
+    <string name="import_settings">Import Settings</string>
+</resources>

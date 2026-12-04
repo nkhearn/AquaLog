@@ -1,0 +1,6 @@
+{
+  "name": "AquaLog",
+  "description": "Offline monthly sink temperature and HSG274 Part 2 compliance logger with PDF report export and device settings migration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
